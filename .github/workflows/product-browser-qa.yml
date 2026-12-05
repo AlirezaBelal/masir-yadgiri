@@ -40,7 +40,7 @@ jobs:
         if: github.event_name != 'pull_request'
         env:
           QA_OUTPUT: ${{ runner.temp }}/masir-evidence/production
-          PRODUCT_URL: https://alirezabelal.github.io/masir-yadgiri/
+          PRODUCT_URL: https://alirezabelal.ir/masir-yadgiri/
         run: |
           node --input-type=module <<'JS'
           import {readFile} from 'node:fs/promises';
